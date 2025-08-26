@@ -1,0 +1,118 @@
+body {
+  background-color: #f9f9fb;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.job-container {
+  padding: 24px;
+}
+
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* mặc định mobile */
+  gap: 24px;
+}
+
+/* Khi màn hình >= 1024px thì 3 cột */
+@media (min-width: 1024px) {
+  .job-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+.job-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.diachi {
+  font-size: 14px;
+  color: #666;
+}
+
+.job-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.job-hot {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+}
+
+.job-salary {
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+.job-deadline {
+  margin-top: 4px;
+  font-size: 15px;
+}
+
+.job-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.job-apply {
+  background: #b38600;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+.xemchitiet{
+  background: #b38600;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.job-apply:hover {
+  background: #8c6d00;
+}
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.page-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.page-btn.active {
+  background: #006400;
+  color: white;
+}
+
+.page-btn:hover {
+  background: #eee;
+}
